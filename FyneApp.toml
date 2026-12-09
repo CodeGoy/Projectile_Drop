@@ -1,0 +1,8 @@
+Website = "https://github.com/CodeGoy"
+
+[Details]
+Icon = "Icon.png"
+Name = "Projectile Drop"
+ID = "com.CodeGoy.drop"
+Version = "0.0.1"
+Build = 1
